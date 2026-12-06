@@ -15,7 +15,7 @@ data:
   DB_USER: "admin"
   DB_PASSWORD: "Cloud123"
   DB_NAME: "cloud"
-
+  
   MAIL_SERVER: "smtp.gmail.com"
   MAIL_PORT: "587"
   MAIL_USERNAME: "rathnarakesh4@gmail.com" 
